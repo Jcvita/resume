@@ -1,15 +1,15 @@
 # Fdb version 4
-["biber JosephVitaResume"] 0 "JosephVitaResume.bcf" "JosephVitaResume.bbl" "JosephVitaResume" 1796777941.01449 0
+["biber JosephVitaResume"] 0 "JosephVitaResume.bcf" "JosephVitaResume.bbl" "JosephVitaResume" 1796778086.52167 0
   "JosephVitaResume.bcf" 0 -1 0 "pdflatex"
   "sample.bib" 0 -1 0 ""
   (generated)
   "JosephVitaResume.bbl"
   "JosephVitaResume.blg"
   (rewritten before read)
-["pdflatex"] 1796777939.37512 "c:/Users/jcvit/Documents/Resume/altacv_security/sec_compliance/JosephVitaResume.tex" "JosephVitaResume.pdf" "JosephVitaResume" 1796777941.01529 0
-  "JosephVitaResume.aux" 1796777940 168 3be72184ad7acf60c98d2a26e99c18f4 "pdflatex"
+["pdflatex"] 1796778084.86797 "c:/Users/jcvit/Documents/Resume/altacv_security/sec_compliance/JosephVitaResume.tex" "JosephVitaResume.pdf" "JosephVitaResume" 1796778086.52244 0
+  "JosephVitaResume.aux" 1796778085 168 3be72184ad7acf60c98d2a26e99c18f4 "pdflatex"
   "JosephVitaResume.bbl" 0 -1 0 "biber JosephVitaResume"
-  "JosephVitaResume.run.xml" 1796777940 2391 c102e52afb60087c8e944b555dbd26e3 "pdflatex"
+  "JosephVitaResume.run.xml" 1796778085 2391 c102e52afb60087c8e944b555dbd26e3 "pdflatex"
   "JosephVitaResume.tex" 1796777937 7447 865185e7671f283eb933807733ce360b ""
   "altacv.cls" 1787643879 11770 9977f379befaf0a430b69853594c5717 ""
   "c:/Users/jcvit/Documents/Resume/altacv_security/sec_compliance/JosephVitaResume.tex" 1796777937 7447 865185e7671f283eb933807733ce360b ""
@@ -183,7 +183,7 @@
   "c:/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map" 1787614269 5623941 fd6636d5e227a07b5f51b082e8f56b18 ""
   "c:/texlive/2026/texmf-var/web2c/pdftex/pdflatex.fmt" 1787614382 3658238 7b394da149776d2a430ad2542ccc31c0 ""
   "c:/texlive/2026/texmf.cnf" 1787614255 713 e69b156964470283e0530f5060668171 ""
-  "page1sidebar.tex" 1793846092 3243 69af391e5e70ba4993005478094446d0 ""
+  "page1sidebar.tex" 1796778084 3243 3679689c356b5f3b53c67f0c9432152d ""
   (generated)
   "JosephVitaResume.aux"
   "JosephVitaResume.bcf"
